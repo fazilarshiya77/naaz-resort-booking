@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Optimization -->
+    <title>Naaz Resort Bookings | Premium Booking Sanctuary</title>
+    <meta name="description" content="Discover and book your next premium vacation with Naaz Resorts. Experience tropical retreats, alpine chalets, desert sanctuaries, and jungle eco-villas with real-time room checking, guest ratings, and reviews." />
+    <meta name="keywords" content="resort booking, luxury travel, hotel reservation, room availability, bali resort, swiss chalet, desert oasis, eco villa, customer reviews" />
+    <meta name="author" content="Naaz Resorts Group" />
+  </head>
+  <body>
+    <!-- App Shell Header -->
+    <header>
+      <div class="container nav-container">
+        <a href="#home" class="logo-link" id="nav-logo">
+          <svg class="logo-icon" viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
+          </svg>
+          <span class="logo-text">NAAZ<span>.</span></span>
+        </a>
+        
+        <nav class="nav-links">
+          <a href="#home" class="nav-link active" id="link-home">Home</a>
+          <a href="#resorts" class="nav-link" id="link-resorts">Resorts</a>
+          <a href="#dashboard" class="nav-link" id="link-dashboard">Dashboard</a>
+          <a href="#admin" class="nav-link" id="link-admin">Admin</a>
+        </nav>
+        
+        <div class="nav-actions">
+          <!-- Dark Mode Toggle -->
+          <button id="theme-toggle" class="btn-icon" aria-label="Toggle Theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+          
+          <!-- Auth Badge / Button -->
+          <div id="auth-header-container">
+            <button id="btn-login-trigger" class="btn-primary">Sign In</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content Dynamic Container -->
+    <main id="app">
+      <!-- Dynamic Views get rendered here -->
+    </main>
+
+    <!-- Global Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h3>NAAZ LUXURY RESORTS</h3>
+            <p>Elevating travel to an art form. We curate highly exclusive, eco-friendly luxury sanctuaries across the world’s most spectacular environments.</p>
+            <div class="social-links">
+              <a href="#" class="btn-icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              </a>
+              <a href="#" class="btn-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#" class="btn-icon" aria-label="Twitter">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Destinations</h4>
+            <ul>
+              <li><a href="#resorts/naaz-serenity">Bali Sanctuary</a></li>
+              <li><a href="#resorts/whispering-pines">Swiss Alpine Chalet</a></li>
+              <li><a href="#resorts/santorini-caldera">Santorini Cliffside Caldera</a></li>
+              <li><a href="#resorts/emerald-forest">Costa Rica Eco-Villa</a></li>
+              <li><a href="#resorts/maldives-azure">Maldives Overwater Retreat</a></li>
+              <li><a href="#resorts/kyoto-bamboo">Kyoto Bamboo Ryokan</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Private Charter flights</a></li>
+              <li><a href="#">Personal Butler Services</a></li>
+              <li><a href="#">Custom Excursions</a></li>
+              <li><a href="#">Wellness Retreation</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:concierge@naazresorts.com">concierge@naazresorts.com</a></li>
+              <li><a href="tel:+18005556229">+1 (800) 555-NAAZ</a></li>
+              <li><a href="#">Global Headquarters, Geneva</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Naaz Luxury Resorts Ltd. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Accessibility</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Global Authentication Modal (Login / Register) -->
+    <div id="auth-modal" class="modal-overlay">
+      <div class="modal-card">
+        <button class="modal-close" id="btn-auth-close" aria-label="Close modal">&times;</button>
+        
+        <!-- Login State -->
+        <div id="auth-state-login">
+          <h2 class="modal-title">Welcome Back</h2>
+          <p class="modal-subtitle">Log in to manage your bookings and rewards</p>
+          <form class="modal-form" id="form-login">
+            <div class="form-field">
+              <label for="login-email">Email Address</label>
+              <input type="email" id="login-email" required placeholder="name@domain.com" />
+            </div>
+            <div class="form-field">
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" required placeholder="••••••••" />
+            </div>
+            <button type="submit" class="btn-primary" style="justify-content: center; margin-top: 10px;">Sign In</button>
+          </form>
+          <div class="modal-switch">
+            Don't have an account? <button class="modal-switch-btn" id="btn-switch-to-register">Create Account</button>
+          </div>
+        </div>
+        
+        <!-- Register State -->
+        <div id="auth-state-register" style="display: none;">
+          <h2 class="modal-title">Create Account</h2>
+          <p class="modal-subtitle">Join Naaz Club to enjoy exclusive guest privileges</p>
+          <form class="modal-form" id="form-register">
+            <div class="form-field">
+              <label for="register-name">Full Name</label>
+              <input type="text" id="register-name" required placeholder="Alexander Mercer" />
+            </div>
+            <div class="form-field">
+              <label for="register-email">Email Address</label>
+              <input type="email" id="register-email" required placeholder="alex@domain.com" />
+            </div>
+            <div class="form-field">
+              <label for="register-phone">Phone Number</label>
+              <input type="tel" id="register-phone" required placeholder="+1 (555) 123-4567" />
+            </div>
+            <div class="form-field">
+              <label for="register-password">Password</label>
+              <input type="password" id="register-password" required placeholder="••••••••" />
+            </div>
+            <button type="submit" class="btn-primary" style="justify-content: center; margin-top: 10px;">Register Account</button>
+          </form>
+          <div class="modal-switch">
+            Already have an account? <button class="modal-switch-btn" id="btn-switch-to-login">Sign In</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Secure Payment Modal -->
+    <div id="payment-modal" class="modal-overlay">
+      <div class="modal-card payment-modal-card">
+        <button class="modal-close" id="btn-payment-close" aria-label="Close modal">&times;</button>
+        <h2 class="modal-title" style="font-size: 24px; display: flex; align-items: center; justify-content: center; gap: 8px;">
+          🔒 Naaz Secure Pay
+        </h2>
+        <p class="modal-subtitle" style="margin-bottom: 20px;">Complete your booking transaction securely</p>
+        
+        <!-- Summary block -->
+        <div class="payment-summary-bar">
+          <div class="pay-summary-resort" id="pay-resort-name">Resort Destination</div>
+          <div class="pay-summary-total">Total Due: <strong id="pay-total-amount">₹0</strong></div>
+        </div>
+
+        <!-- Payment tabs -->
+        <div class="payment-tabs">
+          <button class="pay-tab-btn active" data-tab="card">💳 Card</button>
+          <button class="pay-tab-btn" data-tab="upi">📱 UPI QR/App</button>
+          <button class="pay-tab-btn" data-tab="netbanking">🏛️ Net Banking</button>
+        </div>
+
+        <!-- Tab contents -->
+        <div class="payment-tab-contents">
+          <!-- CARD PANEL -->
+          <div id="pay-panel-card" class="pay-panel active">
+            <form id="form-pay-card" class="modal-form">
+              <div class="form-field">
+                <label for="card-holder">Cardholder Name</label>
+                <input type="text" id="card-holder" required placeholder="e.g. Sophia Chen" />
+              </div>
+              <div class="form-field">
+                <label for="card-number" style="display: flex; justify-content: space-between;">
+                  <span>Card Number</span>
+                  <span id="card-type-logo" class="card-logo"></span>
+                </label>
+                <input type="text" id="card-number" required placeholder="4111 2222 3333 4444" maxlength="19" />
+              </div>
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="card-expiry">Expiry Date</label>
+                  <input type="text" id="card-expiry" required placeholder="MM/YY" maxlength="5" />
+                </div>
+                <div class="form-field">
+                  <label for="card-cvv" style="display: flex; justify-content: space-between;">
+                    <span>CVV</span>
+                    <span id="btn-toggle-cvv" style="cursor: pointer; font-size: 11px; text-transform: uppercase; color: var(--accent-secondary); font-weight: 700;">Show</span>
+                  </label>
+                  <input type="password" id="card-cvv" required placeholder="•••" maxlength="4" pattern="\\d{3,4}" />
+                </div>
+              </div>
+              <button type="submit" class="btn-accent pay-submit-btn" style="justify-content: center; margin-top: 10px; width:100%;">Pay Securely</button>
+            </form>
+          </div>
+
+          <!-- UPI PANEL -->
+          <div id="pay-panel-upi" class="pay-panel">
+            <div class="upi-option-selector">
+              <button class="upi-mode-btn active" id="btn-upi-qr">Show QR Code</button>
+              <button class="upi-mode-btn" id="btn-upi-id">Enter UPI ID</button>
+            </div>
+            
+            <div id="upi-qr-wrapper" class="upi-content-view active">
+              <div class="upi-qr-container">
+                <!-- Premium SVG generated QR code with Naaz logo styling -->
+                <div class="upi-qr-svg-holder">
+                  <svg class="qr-svg" viewBox="0 0 100 100" width="160" height="160">
+                    <rect width="100" height="100" fill="#ffffff"/>
+                    <!-- QR Corners -->
+                    <rect x="10" y="10" width="25" height="25" fill="#2d5a44" rx="2"/>
+                    <rect x="13" y="13" width="19" height="19" fill="#ffffff"/>
+                    <rect x="16" y="16" width="13" height="13" fill="#2d5a44"/>
+                    
+                    <rect x="65" y="10" width="25" height="25" fill="#2d5a44" rx="2"/>
+                    <rect x="68" y="13" width="19" height="19" fill="#ffffff"/>
+                    <rect x="71" y="16" width="13" height="13" fill="#2d5a44"/>
+                    
+                    <rect x="10" y="65" width="25" height="25" fill="#2d5a44" rx="2"/>
+                    <rect x="13" y="68" width="19" height="19" fill="#ffffff"/>
+                    <rect x="16" y="71" width="13" height="13" fill="#2d5a44"/>
+
+                    <!-- QR Center Logo Holder -->
+                    <rect x="42" y="42" width="16" height="16" fill="#c99c33" rx="3"/>
+                    <text x="50" y="52" font-family="Playfair Display" font-size="10" fill="#ffffff" font-weight="bold" text-anchor="middle">N</text>
+
+                    <!-- QR Data bits (simulated classy grid patterns) -->
+                    <rect x="40" y="12" width="5" height="5" fill="#1e2924"/>
+                    <rect x="50" y="15" width="8" height="5" fill="#2d5a44"/>
+                    <rect x="42" y="25" width="5" height="8" fill="#1e2924"/>
+                    <rect x="12" y="45" width="8" height="5" fill="#2d5a44"/>
+                    <rect x="25" y="40" width="5" height="10" fill="#1e2924"/>
+                    <rect x="65" y="45" width="12" height="5" fill="#2d5a44"/>
+                    <rect x="80" y="40" width="5" height="8" fill="#1e2924"/>
+                    <rect x="45" y="65" width="8" height="5" fill="#2d5a44"/>
+                    <rect x="40" y="75" width="5" height="12" fill="#1e2924"/>
+                    <rect x="55" y="80" width="10" height="5" fill="#2d5a44"/>
+                    <rect x="75" y="65" width="5" height="10" fill="#1e2924"/>
+                    <rect x="70" y="80" width="10" height="8" fill="#2d5a44"/>
+                  </svg>
+                </div>
+                <div class="upi-timer" id="upi-countdown">QR active for 05:00</div>
+              </div>
+              <p class="upi-instructions">Scan this QR code using any UPI app (BHIM, Google Pay, PhonePe, Paytm, CRED) to complete payment.</p>
+              <button class="btn-accent pay-submit-btn" id="btn-confirm-qr-pay" style="justify-content: center; width: 100%; margin-top: 15px;">I have paid via QR Code</button>
+            </div>
+
+            <div id="upi-id-wrapper" class="upi-content-view">
+              <form id="form-pay-upi" class="modal-form">
+                <div class="form-field">
+                  <label for="upi-address">Virtual Payment Address (UPI ID)</label>
+                  <input type="text" id="upi-address" required placeholder="e.g. name@okaxis" pattern="^.+@.+$" />
+                </div>
+                <button type="submit" class="btn-accent pay-submit-btn" style="justify-content: center; margin-top: 10px; width:100%;">Verify & Pay</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- NET BANKING PANEL -->
+          <div id="pay-panel-netbanking" class="pay-panel">
+            <form id="form-pay-netbanking" class="modal-form">
+              <div class="form-field">
+                <label for="netbanking-bank">Select Your Bank</label>
+                <select id="netbanking-bank" required>
+                  <option value="" disabled selected>-- Choose Bank --</option>
+                  <option value="HDFC Bank">HDFC Bank</option>
+                  <option value="ICICI Bank">ICICI Bank</option>
+                  <option value="State Bank of India">State Bank of India</option>
+                  <option value="Axis Bank">Axis Bank</option>
+                  <option value="Kotak Mahindra Bank">Kotak Mahindra Bank</option>
+                  <option value="IndusInd Bank">IndusInd Bank</option>
+                  <option value="Yes Bank">Yes Bank</option>
+                </select>
+              </div>
+              <button type="submit" class="btn-accent pay-submit-btn" style="justify-content: center; margin-top: 15px; width:100%;">Proceed to NetBanking Portal</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- TRANSACTION PROCESSING SCREEN -->
+        <div id="payment-processing-screen" class="payment-processing-wrap" style="display: none;">
+          <div class="processing-spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring-inner"></div>
+            <span class="lock-icon">🔒</span>
+          </div>
+          <h3 class="processing-title" id="processing-status-title">Securing Connection...</h3>
+          <div class="processing-steps-list">
+            <div class="step-item active" id="step-1">✓ Initializing secure connection...</div>
+            <div class="step-item" id="step-2">○ Encrypting transaction details...</div>
+            <div class="step-item" id="step-3">○ Verifying credentials with bank...</div>
+            <div class="step-item" id="step-4">○ Authorizing funds transfer...</div>
+          </div>
+        </div>
+
+        <div class="payment-security-footer">
+          <span>🛡️ PCI-DSS Compliant &bull; 256-Bit SSL Encryption &bull; Secured by Razorpay</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main JS Application script loaded as modern ES module -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
